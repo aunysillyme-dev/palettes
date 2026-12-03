@@ -1,0 +1,28 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "flexoki": {
+          "paper": "#FFFCF0",
+          "black": "#100F0F",
+          "red-600": "#AF3029",
+          "red-400": "#D14D41",
+          "orange-600": "#BC5215",
+          "orange-400": "#DA702C",
+          "yellow-600": "#AD8301",
+          "yellow-400": "#D0A215",
+          "green-600": "#66800B",
+          "green-400": "#879A39",
+          "cyan-600": "#24837B",
+          "cyan-400": "#3AA99F",
+          "blue-600": "#205EA6",
+          "blue-400": "#4385BE",
+          "purple-600": "#5E409D",
+          "purple-400": "#8B7EC8",
+          "magenta-600": "#A02F6F",
+          "magenta-400": "#CE5D97"
+        }
+      }
+    }
+  }
+}

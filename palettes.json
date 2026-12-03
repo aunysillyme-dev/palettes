@@ -1,0 +1,222 @@
+{
+  "reviewed": "2026-12-03",
+  "palettes": [
+    {
+      "id": "flexoki",
+      "name": "Flexoki",
+      "kind": "scale",
+      "description": "An ink-on-paper palette: a warm paper base, a near-black ink and eight accents, each with a darker value for light mode and a lighter value for dark mode.",
+      "author": "aunysillyme",
+      "added": "2026-12-03",
+      "colors": [
+        {
+          "name": "paper",
+          "hex": "#FFFCF0",
+          "role": "page background in light mode, text in dark mode"
+        },
+        {
+          "name": "black",
+          "hex": "#100F0F",
+          "role": "text in light mode, page background in dark mode"
+        },
+        {
+          "name": "red-600",
+          "hex": "#AF3029",
+          "role": "red accent on paper (light mode)"
+        },
+        {
+          "name": "red-400",
+          "hex": "#D14D41",
+          "role": "red accent on black (dark mode)"
+        },
+        {
+          "name": "orange-600",
+          "hex": "#BC5215",
+          "role": "orange accent on paper (light mode)"
+        },
+        {
+          "name": "orange-400",
+          "hex": "#DA702C",
+          "role": "orange accent on black (dark mode)"
+        },
+        {
+          "name": "yellow-600",
+          "hex": "#AD8301",
+          "role": "yellow accent on paper (light mode)"
+        },
+        {
+          "name": "yellow-400",
+          "hex": "#D0A215",
+          "role": "yellow accent on black (dark mode)"
+        },
+        {
+          "name": "green-600",
+          "hex": "#66800B",
+          "role": "green accent on paper (light mode)"
+        },
+        {
+          "name": "green-400",
+          "hex": "#879A39",
+          "role": "green accent on black (dark mode)"
+        },
+        {
+          "name": "cyan-600",
+          "hex": "#24837B",
+          "role": "cyan accent on paper (light mode)"
+        },
+        {
+          "name": "cyan-400",
+          "hex": "#3AA99F",
+          "role": "cyan accent on black (dark mode)"
+        },
+        {
+          "name": "blue-600",
+          "hex": "#205EA6",
+          "role": "blue accent on paper (light mode)"
+        },
+        {
+          "name": "blue-400",
+          "hex": "#4385BE",
+          "role": "blue accent on black (dark mode)"
+        },
+        {
+          "name": "purple-600",
+          "hex": "#5E409D",
+          "role": "purple accent on paper (light mode)"
+        },
+        {
+          "name": "purple-400",
+          "hex": "#8B7EC8",
+          "role": "purple accent on black (dark mode)"
+        },
+        {
+          "name": "magenta-600",
+          "hex": "#A02F6F",
+          "role": "magenta accent on paper (light mode)"
+        },
+        {
+          "name": "magenta-400",
+          "hex": "#CE5D97",
+          "role": "magenta accent on black (dark mode)"
+        }
+      ],
+      "pairs": [
+        {
+          "fg": "black",
+          "bg": "paper",
+          "min": 7
+        },
+        {
+          "fg": "paper",
+          "bg": "black",
+          "min": 7
+        },
+        {
+          "fg": "red-600",
+          "bg": "paper",
+          "min": 4.5
+        },
+        {
+          "fg": "red-400",
+          "bg": "black",
+          "min": 3
+        },
+        {
+          "fg": "orange-600",
+          "bg": "paper",
+          "min": 4.5
+        },
+        {
+          "fg": "orange-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "yellow-600",
+          "bg": "paper",
+          "min": 3
+        },
+        {
+          "fg": "yellow-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "green-600",
+          "bg": "paper",
+          "min": 3
+        },
+        {
+          "fg": "green-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "cyan-600",
+          "bg": "paper",
+          "min": 3
+        },
+        {
+          "fg": "cyan-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "blue-600",
+          "bg": "paper",
+          "min": 4.5
+        },
+        {
+          "fg": "blue-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "purple-600",
+          "bg": "paper",
+          "min": 4.5
+        },
+        {
+          "fg": "purple-400",
+          "bg": "black",
+          "min": 4.5
+        },
+        {
+          "fg": "magenta-600",
+          "bg": "paper",
+          "min": 4.5
+        },
+        {
+          "fg": "magenta-400",
+          "bg": "black",
+          "min": 4.5
+        }
+      ],
+      "tags": {
+        "hue": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "cyan",
+          "blue",
+          "purple",
+          "magenta"
+        ],
+        "tone": "both",
+        "mood": [
+          "warm",
+          "print",
+          "readable"
+        ]
+      },
+      "source": {
+        "creator": "Steph Ango",
+        "url": "https://stephango.com/flexoki",
+        "license": "MIT",
+        "permission": "license",
+        "attribution": "Flexoki by Steph Ango (https://stephango.com/flexoki), MIT License"
+      }
+    }
+  ]
+}

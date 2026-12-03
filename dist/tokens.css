@@ -1,0 +1,40 @@
+/* Generated from palettes.json by scripts/build.py. Each palette keeps its own license. */
+:root {
+  /* Flexoki by Steph Ango (https://stephango.com/flexoki), MIT License */
+  --flexoki-paper: #FFFCF0;
+  --flexoki-paper-oklch: oklch(99.0% 0.016 95.2);
+  --flexoki-black: #100F0F;
+  --flexoki-black-oklch: oklch(17.0% 0.002 17.3);
+  --flexoki-red-600: #AF3029;
+  --flexoki-red-600-oklch: oklch(50.4% 0.165 27.8);
+  --flexoki-red-400: #D14D41;
+  --flexoki-red-400-oklch: oklch(59.7% 0.169 28.4);
+  --flexoki-orange-600: #BC5215;
+  --flexoki-orange-600-oklch: oklch(56.6% 0.152 45.0);
+  --flexoki-orange-400: #DA702C;
+  --flexoki-orange-400-oklch: oklch(65.8% 0.154 49.3);
+  --flexoki-yellow-600: #AD8301;
+  --flexoki-yellow-600-oklch: oklch(63.3% 0.130 85.8);
+  --flexoki-yellow-400: #D0A215;
+  --flexoki-yellow-400-oklch: oklch(73.5% 0.146 87.5);
+  --flexoki-green-600: #66800B;
+  --flexoki-green-600-oklch: oklch(55.9% 0.134 122.9);
+  --flexoki-green-400: #879A39;
+  --flexoki-green-400-oklch: oklch(65.1% 0.124 119.4);
+  --flexoki-cyan-600: #24837B;
+  --flexoki-cyan-600-oklch: oklch(55.4% 0.086 186.7);
+  --flexoki-cyan-400: #3AA99F;
+  --flexoki-cyan-400-oklch: oklch(67.0% 0.100 186.6);
+  --flexoki-blue-600: #205EA6;
+  --flexoki-blue-600-oklch: oklch(48.2% 0.132 254.8);
+  --flexoki-blue-400: #4385BE;
+  --flexoki-blue-400-oklch: oklch(59.9% 0.110 247.0);
+  --flexoki-purple-600: #5E409D;
+  --flexoki-purple-600-oklch: oklch(45.4% 0.145 294.8);
+  --flexoki-purple-400: #8B7EC8;
+  --flexoki-purple-400-oklch: oklch(63.5% 0.110 291.0);
+  --flexoki-magenta-600: #A02F6F;
+  --flexoki-magenta-600-oklch: oklch(49.5% 0.161 349.8);
+  --flexoki-magenta-400: #CE5D97;
+  --flexoki-magenta-400-oklch: oklch(63.5% 0.157 350.5);
+}
