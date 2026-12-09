@@ -1,0 +1,16 @@
+name: Report an error
+description: Report a wrong value, a missing credit or a palette that should come out
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Palette and problem
+      description: Name the palette and color or file, and describe what is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or steps to verify
+    validations:
+      required: true
