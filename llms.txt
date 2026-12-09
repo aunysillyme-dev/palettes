@@ -1,0 +1,23 @@
+# Palettes
+
+> Open color palette data for designers and AI agents: hex and OKLCH values, roles, WCAG-checked contrast pairs and a license for every palette, ready as CSS variables, Tailwind colors and a DESIGN.md.
+
+Use a palette by reading dist/DESIGN.md, or import dist/tokens.css or dist/tailwind.colors.json. Keep each palette's attribution line.
+
+## Docs
+
+- [README](https://github.com/aunysillyme-dev/palettes/blob/main/README.md): What each palette holds, what gets in and how to add one.
+- [DESIGN.md for agents](https://github.com/aunysillyme-dev/palettes/blob/main/dist/DESIGN.md): Every token with its hex, OKLCH value, role and passing contrast pairs.
+- [Contributing](https://github.com/aunysillyme-dev/palettes/blob/main/CONTRIBUTING.md): The three permissions and the format rules.
+
+## Reference
+
+- [palettes.json](https://github.com/aunysillyme-dev/palettes/blob/main/palettes.json): The source data for every palette.
+- [CSS variables](https://github.com/aunysillyme-dev/palettes/blob/main/dist/tokens.css): Hex and OKLCH custom properties per palette.
+- [Tailwind colors](https://github.com/aunysillyme-dev/palettes/blob/main/dist/tailwind.colors.json): A config fragment under theme.extend.colors.
+- [Licenses](https://github.com/aunysillyme-dev/palettes/blob/main/LICENSE.md): CC BY 4.0 for data, MIT for code, each palette's own license kept.
+
+## Optional
+
+- [Color stack](https://github.com/aunysillyme-dev/stack/tree/main/03-color-stack): Tools and workflows for ramps, tokens, contrast and gradients.
+- [Agent instructions](https://github.com/aunysillyme-dev/palettes/blob/main/AGENTS.md): Commands and rules for editing this repository.

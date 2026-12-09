@@ -1,0 +1,33 @@
+name: Suggest a palette
+description: Propose a palette that is original, openly licensed or approved by its creator
+body:
+  - type: input
+    id: palette
+    attributes:
+      label: Palette name and link
+    validations:
+      required: true
+  - type: dropdown
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - original (I made it)
+        - license (MIT, Apache-2.0, CC0-1.0 or CC-BY-4.0)
+        - consent (the creator agreed in writing)
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: License or consent link
+      description: The license page, or the creator's own post or comment granting permission.
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Observable success check
+      description: What a reviewer can see when this is done, for example "the palette is in palettes.json and every declared pair passes validate.py".
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a rights or security problem privately
+    url: https://github.com/aunysillyme-dev/palettes/security/advisories/new
+    about: Use private vulnerability reporting for anything you would rather not post in public.
