@@ -19,5 +19,6 @@ Use a palette by reading dist/DESIGN.md, or import dist/tokens.css or dist/tailw
 
 ## Optional
 
+- [Project page](https://aunysillyme.dev/projects/palettes/): Overview, formats, permissions and how to add a palette.
 - [Color stack](https://github.com/aunysillyme-dev/stack/tree/main/03-color-stack): Tools and workflows for ramps, tokens, contrast and gradients.
 - [Agent instructions](https://github.com/aunysillyme-dev/palettes/blob/main/AGENTS.md): Commands and rules for editing this repository.
