@@ -131,6 +131,7 @@ Everything runs offline with the Python standard library. [CONTRIBUTING.md](CONT
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-06-light.svg"><img src="docs/readme/section-06.svg" alt="06 / Read next" width="550" height="40"></picture>
 
+- [Project page](https://aunysillyme.dev/projects/palettes/): what it is, how to use a palette and how to add one, on aunysillyme.dev.
 - [Color stack](https://github.com/aunysillyme-dev/stack/tree/main/03-color-stack): tools and workflows for ramps, tokens, contrast and gradients.
 - [CONTRIBUTING.md](CONTRIBUTING.md): permissions, format rules and the pull request checklist.
 - [CHANGELOG.md](CHANGELOG.md): what changed in each release.
