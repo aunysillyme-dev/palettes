@@ -68,9 +68,10 @@ def palette(p, seen):
         for s in stops:
             require(set(s) == {"color", "position"}, f"{where}: each stop needs color and position")
             require(s["color"] in names, f"{where}: stop color {s['color']} is not in colors")
-            require(isinstance(s["position"], (int, float)) and last < s["position"] <= 100,
+            position = s["position"]
+            require(type(position) in (int, float) and 0 <= position <= 100 and last < position,
                     f"{where}: stop positions must rise from 0 to 100")
-            last = s["position"]
+            last = position
     else:
         require("stops" not in p, f"{where}: only gradients have stops")
 

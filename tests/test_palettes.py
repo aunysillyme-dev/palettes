@@ -67,6 +67,20 @@ class Validator(unittest.TestCase):
     def test_rejects_stops_outside_gradients(self):
         self.bad(lambda p: p.update(stops=[{"color": "paper", "position": 0}]), "only gradients")
 
+    def test_gradient_positions_are_increasing_percentages(self):
+        p = copy.deepcopy(BASE["palettes"][0])
+        p["kind"] = "gradient"
+        p["stops"] = [{"color": "paper", "position": 0},
+                      {"color": "yellow-600", "position": 42.5},
+                      {"color": "paper", "position": 100}]
+        validate.palette(p, set())
+        for index, position in [(0, False), (0, True), (0, -0.1), (1, 0), (2, 10), (2, 100.1)]:
+            with self.subTest(index=index, position=position):
+                invalid = copy.deepcopy(p)
+                invalid["stops"][index]["position"] = position
+                with self.assertRaisesRegex(validate.Invalid, "stop positions"):
+                    validate.palette(invalid, set())
+
 
 class Build(unittest.TestCase):
     def test_generated_files_are_current(self):
